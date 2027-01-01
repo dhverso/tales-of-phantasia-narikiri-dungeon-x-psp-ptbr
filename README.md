@@ -72,9 +72,6 @@ os dois jogos de uma vez, e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Ins
 | Logotipos e títulos dos jogos | São marcas. O que estava em japonês aparece em letras latinas. |
 | Créditos da equipe e títulos das músicas do Modo de som | São nomes de pessoas e de faixas. |
 
-**Pode aparecer em japonês:** o nome de alguns moradores do Narikiri Dungeon X, acima da fala. A fala deles está em português. Se
-encontrar um, mande um print numa [issue](../../issues).
-
 ## 💿 O que você precisa
 
 - A sua **própria cópia** do jogo, versão **japonesa** (ULJS-00293) de PSP, em formato `.iso`. **Este projeto não distribui o jogo.**
