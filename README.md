@@ -37,8 +37,8 @@ história, diálogos, conversas opcionais, menus, artes, itens, legendas das lut
 | Tela de título | Abertura com a letra da música |
 | ![Cena da história](imagens/fotos/09.jpg) | ![Conversa opcional](imagens/fotos/10.jpg) |
 | Cena da história | Conversa opcional |
-| ![Fim da luta](imagens/fotos/12.jpg) | |
-| Fim da luta | |
+| ![Menu](imagens/fotos/11.jpg) | ![Fim da luta](imagens/fotos/12.jpg) |
+| Menu | Fim da luta |
 
 ## 📥 Download
 
