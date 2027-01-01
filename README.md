@@ -108,7 +108,6 @@ Aplique o `.xdelta` na sua ISO. O resultado é uma ISO nova, um pouco maior; gua
 - Baixe a tradução **só pela página de [Releases](../../releases) deste repositório**.
 - Faça backup do seu save antes de jogar.
 - A tradução muda os programas do jogo (`EBOOT.BIN` e `top.prx`), porque é neles que ficam os menus, as letras e as legendas das lutas.
-- **RetroAchievements:** como o `EBOOT.BIN` muda, as conquistas **não são reconhecidas** com a tradução.
 
 ## ❓ Não funcionou?
 
